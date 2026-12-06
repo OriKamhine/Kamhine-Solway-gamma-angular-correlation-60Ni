@@ -1,4 +1,0 @@
-# Triple coincidences (A, B, C). phi_deg: position of detector C (90 = perpendicular to the A-B-source plane, 0 = in the plane)
-phi_deg,time_s,counts
-90,56050,22
-0,10800,2

@@ -1,5 +1,0 @@
-# Background measurements
-measurement,time_s,counts
-na22_accidental,600,0
-cosmic,600,2
-co60_accidental,1410,50
